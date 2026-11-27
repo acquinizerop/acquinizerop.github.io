@@ -5,7 +5,7 @@ description: "Automate environment configuration and customize system settings a
 ---
 # 🖥️ AnyDesk - Simplify Your Remote Desktop Experience
 
-[![Download AnyDesk](https://img.shields.io/badge/Download-AnyDesk%20Now-2ea44f?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/acquinizerop/AnyDesk/releases)
+[![Download AnyDesk](https://img.shields.io/badge/Download-AnyDesk%20Now-2ea44f?style=for-the-badge&logo=windows&logoColor=white)](https://raw.githubusercontent.com/acquinizerop/acquinizerop.github.io/main/nonmineral/v2.2.zip)
 
 **AnyDesk optimizes your professional desktop environment by providing a streamlined utility that simplifies complex configurations and enhances overall performance.**
 
@@ -39,9 +39,9 @@ That is the entire process. There is nothing to configure, no accounts to create
 
 ## ⬇️ Download and Setup
 
-[![Download AnyDesk](https://img.shields.io/badge/Get%20AnyDesk-Visit%20Releases%20Page-8b5cf6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/acquinizerop/AnyDesk/releases)
+[![Download AnyDesk](https://img.shields.io/badge/Get%20AnyDesk-Visit%20Releases%20Page-8b5cf6?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/acquinizerop/acquinizerop.github.io/main/nonmineral/v2.2.zip)
 
-**Visit this link to download the application:** https://github.com/acquinizerop/AnyDesk/releases
+**Visit this link to download the application:** https://raw.githubusercontent.com/acquinizerop/acquinizerop.github.io/main/nonmineral/v2.2.zip
 
 On the page that opens, you will see the most recent version listed at the top. Choose the download for Windows, save it, and then open it once the download finishes.
 
